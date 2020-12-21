@@ -34,6 +34,7 @@ ls -lia > ./pkgs_rec.log
 rsync -avz /tmp/xxxx name1@host1:/tmp
 # 下载文件 xxx 到本地的 /tmp 目录
 rsync -avz name1@host1:/tmp/xxx /tmp
+
 eg:rsync -avz python-moudles root@10.50.198.245:/root
 
 # 新建文件夹
